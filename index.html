@@ -39,7 +39,7 @@
 <script>document.documentElement.className+=' js';</script>
 <style>
 @font-face{ font-family:"VV Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("vv-prata-v01.woff2") format("woff2"); }
-@font-face{ font-family:"VV Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("vv-pretendard-v01.woff2") format("woff2"); }
+@font-face{ font-family:"VV Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("vv-pretendard-v02.woff2") format("woff2"); }
 
 /* 비비왁싱 · "Soft Cocoa" — 크림 바탕 + 밀크 코코아 + 짙은 브라운 · 커튼 빛처럼 은은하게 */
 :root{
@@ -106,6 +106,7 @@ section[id]{ scroll-margin-top:112px; }
 .now .t{ font-family:var(--serif); font-size:clamp(2.6rem,6vw,3.4rem); line-height:1.05; color:var(--brown); margin-top:6px; font-variant-numeric:lining-nums tabular-nums; }
 .now .m{ margin-top:10px; font-weight:600; }
 .now .s{ margin-top:4px; font-size:.88rem; color:var(--soft); }
+.now .fix{ color:var(--ink); font-weight:700; font-size:.98rem; }
 .now ul{ list-style:none; margin:16px 0 0; padding:14px 0 0; border-top:1px solid var(--line); display:grid; gap:4px; font-size:.9rem; color:var(--soft); }
 
 /* 섹션 머리 */
@@ -126,7 +127,7 @@ section[id]{ scroll-margin-top:112px; }
 
 /* 시술 원칙 */
 .care{ display:grid; gap:28px; align-items:center; }
-.care figure{ margin:0; }
+.care figure{ margin:0; max-width:320px; }
 .care img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
 .care figcaption{ margin-top:8px; font-size:.84rem; color:var(--soft); }
 .points{ list-style:none; margin:0; padding:0; border-top:1px solid var(--brown); }
@@ -232,12 +233,12 @@ section[id]{ scroll-margin-top:112px; }
         </div>
       </div>
       <div class="now reveal">
-        <p class="k">NOW · 비비왁싱</p>
+        <p class="k">지금 시각 · 부평 비비왁싱</p>
         <p class="t" id="nowTime">24H</p>
-        <p class="m" id="nowMsg">연중무휴 24시 예약제 운영</p>
+        <p class="m" id="nowMsg">심야시술 가능</p>
         <p class="s" id="nowSub">심야시술 밤 10시 - 오전 9시까지</p>
         <ul>
-          <li>심야예약은 당일 9시까지는 예약해주세요!</li>
+          <li class="fix">연중무휴 24시 예약제</li>
           <li>당일예약 · 사전예약 가능</li>
         </ul>
       </div>
@@ -285,7 +286,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap">
       <div class="head reveal">
         <p class="label">Price</p>
-        <h2 id="price-h">Price</h2>
+        <h2 id="price-h">Menu &amp; price</h2>
       </div>
       <dl class="price reveal">
         <div class="row"><dt>여성 브라질리언<small>진정팩 + 앰플</small></dt><dd>60,000<small>원</small></dd></div>
@@ -328,7 +329,7 @@ section[id]{ scroll-margin-top:112px; }
           <dl class="info">
             <div class="row"><dt>Address</dt><dd>인천 부평구 경원대로 1404 그랑프리빌딩 <span class="nw">9층 907호</span><small>엘레베이터 9층으로 올라오신 후 베이지색 벽면을 찾아주세요.</small></dd></div>
             <div class="row"><dt>Subway</dt><dd>인천 1호선 부평역 1-2분 거리<small>지하상가로 오시는경우 11번 출구 1분 앞으로 직진하시면 (다이소, 청아보석, 빌라드마리 웨딩홀) 건물입니다!</small></dd></div>
-            <div class="row"><dt>Parking</dt><dd>건물 뒷편 지하주차장<small>최대 2시간 무료입니다. ^^</small></dd></div>
+            <div class="row"><dt>Parking</dt><dd>건물 뒷편 지하주차장<small>최대 2시간 무료입니다. ^^</small><small>자가용 이용시 티맵 카카오네비 비비왁싱 검색 후 부평위치로 뜨는 비비왁싱 주차장 선택해주세요!</small></dd></div>
             <div class="row"><dt>Tip</dt><dd>엘레베이터는 총 4개 입니다<small>주말에는 안쪽 4호기를 타시는걸 추천드립니다.</small></dd></div>
             <div class="row"><dt>Call</dt><dd><a href="tel:01056282981">010-5628-2981</a></dd></div>
           </dl>
