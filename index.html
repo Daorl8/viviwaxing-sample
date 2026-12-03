@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>비비왁싱 Vivi Waxing | 부평역 24시 예약제 왁싱샵</title>
+<meta name="description" content="인천 부평역 1분, 다이소 건물 9층 비비왁싱. 연중무휴 24시 예약제 · 심야시술 가능 · 개인룸 · 개인샤워실 · 브로우바 · 지하주차장 2시간 무료." />
+<meta name="theme-color" content="#FAF6F1" />
+<link rel="canonical" href="https://viviwaxing-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="비비왁싱" />
+<meta property="og:title" content="비비왁싱 Vivi Waxing · 부평역 24시 예약제" />
+<meta property="og:description" content="불편없는 포근한 공간이 되어드릴께요. 개인룸 · 개인샤워실 · 브로우바." />
+<meta property="og:url" content="https://viviwaxing-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://viviwaxing-sample.lgt3232.workers.dev/og-vivi.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "비비왁싱",
+  "alternateName": "Vivi Waxing",
+  "url": "https://viviwaxing-sample.lgt3232.workers.dev/",
+  "image": "https://viviwaxing-sample.lgt3232.workers.dev/og-vivi.jpg",
+  "telephone": "+82-10-5628-2981",
+  "priceRange": "60,000원 - 85,000원",
+  "address": { "@type": "PostalAddress", "streetAddress": "경원대로 1404 그랑프리빌딩 9층 907호", "addressLocality": "부평구", "addressRegion": "인천광역시", "addressCountry": "KR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" }
+  ],
+  "sameAs": ["https://www.instagram.com/viviwaxing/", "https://blog.naver.com/kbb0190", "https://pf.kakao.com/_xexakYxb"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="vv-prata-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"VV Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("vv-prata-v01.woff2") format("woff2"); }
+@font-face{ font-family:"VV Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("vv-pretendard-v01.woff2") format("woff2"); }
+
+/* 비비왁싱 · "Soft Cocoa" — 크림 바탕 + 밀크 코코아 + 짙은 브라운 · 커튼 빛처럼 은은하게 */
+:root{
+  --cream:#FAF6F1;
+  --milk:#F1E8DE;       /* 띠 */
+  --card:#FFFCF8;
+  --ink:#2F2621;
+  --soft:#6B5D53;
+  --line:#E4D8CB;
+  --cocoa:#7D604E;      /* 영문 라벨 · 번호 글자(크림 5.3 · 밀크 4.7) */
+  --brown:#4E3A2F;      /* 버튼 · 라벨 · 포인트 글자 */
+  --serif:"VV Serif", "VV Sans", serif;
+  --sans:"VV Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,56px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--cream); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.8; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1160px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--brown); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1px solid var(--brown); border-radius:var(--r); font-size:.95rem; font-weight:600; transition:background .25s ease, color .25s ease; }
+.btn.dark{ background:var(--brown); color:#fff; }
+.btn.line{ background:transparent; color:var(--brown); }
+.btn svg{ width:17px; height:17px; flex:none; }
+@media (hover:hover){ .btn.dark:hover{ background:#3B2B22; } .btn.line:hover{ background:var(--brown); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--cream); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo{ font-family:var(--serif); font-weight:400; font-size:1.35rem; letter-spacing:.04em; white-space:nowrap; }
+.logo small{ font-family:var(--sans); font-size:.74rem; font-weight:500; letter-spacing:0; color:var(--soft); margin-left:8px; }
+.nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,28px); }
+.nav a:not(.btn){ font-family:var(--serif); font-size:.95rem; color:var(--soft); white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--ink); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:18px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--serif); font-size:.92rem; color:var(--soft); }
+
+/* 히어로: 커튼 빛 */
+.hero{ position:relative; overflow:hidden; background:var(--milk); }
+.hero::before{ content:""; position:absolute; inset:0; background:url("vv-curtain.webp") center / cover no-repeat; opacity:.55; }
+.hero::after{ content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(250,246,241,.96) 0%, rgba(250,246,241,.86) 46%, rgba(250,246,241,.45) 100%); }
+.hero .grid{ position:relative; z-index:1; display:grid; gap:28px; align-items:center; padding-top:clamp(48px,8vw,104px); padding-bottom:clamp(56px,8vw,110px); }
+.hero .label{ margin-bottom:16px; }
+.hero h1{ font-family:var(--serif); font-weight:400; font-size:clamp(3rem,9vw,6.2rem); line-height:.98; letter-spacing:.01em; color:var(--brown); }
+.hero .lead{ margin-top:24px; font-size:clamp(1.08rem,2.5vw,1.3rem); font-weight:500; color:var(--ink); }
+.hero .lead2{ margin-top:6px; color:var(--soft); }
+.hero .btns{ margin-top:28px; }
+.now{ background:rgba(255,252,248,.9); border:1px solid var(--line); border-radius:var(--r); padding:24px 24px 22px; max-width:360px; }
+.now .k{ font-family:var(--serif); font-size:.92rem; color:var(--cocoa); letter-spacing:.06em; }
+.now .t{ font-family:var(--serif); font-size:clamp(2.6rem,6vw,3.4rem); line-height:1.05; color:var(--brown); margin-top:6px; font-variant-numeric:lining-nums tabular-nums; }
+.now .m{ margin-top:10px; font-weight:600; }
+.now .s{ margin-top:4px; font-size:.88rem; color:var(--soft); }
+.now ul{ list-style:none; margin:16px 0 0; padding:14px 0 0; border-top:1px solid var(--line); display:grid; gap:4px; font-size:.9rem; color:var(--soft); }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(80px,11vw,128px) 0 0; }
+.band{ background:var(--milk); padding-bottom:clamp(80px,11vw,128px); margin-top:clamp(80px,11vw,128px); }
+.label{ font-family:var(--serif); font-size:.9rem; letter-spacing:.14em; text-transform:uppercase; color:var(--cocoa); }
+.head{ display:grid; gap:10px; margin-bottom:clamp(28px,4.5vw,48px); }
+.head h2{ font-family:var(--serif); font-weight:400; font-size:clamp(2.1rem,5.4vw,3.4rem); line-height:1.1; color:var(--brown); text-wrap:balance; }
+.head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
+
+/* 공간 */
+.rooms{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.rooms li{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:22px 18px; }
+.rooms .en{ font-family:var(--serif); font-size:.95rem; color:var(--cocoa); }
+.rooms b{ display:block; margin-top:6px; font-size:1.05rem; font-weight:700; }
+.quote{ margin-top:clamp(28px,4vw,44px); padding:24px 0 0; border-top:1px solid var(--line); font-size:clamp(1rem,2.2vw,1.12rem); color:var(--ink); text-wrap:balance; }
+.quote small{ display:block; margin-top:6px; font-size:.86rem; color:var(--soft); }
+
+/* 시술 원칙 */
+.care{ display:grid; gap:28px; align-items:center; }
+.care figure{ margin:0; }
+.care img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.care figcaption{ margin-top:8px; font-size:.84rem; color:var(--soft); }
+.points{ list-style:none; margin:0; padding:0; border-top:1px solid var(--brown); }
+.points li{ display:grid; grid-template-columns:48px 1fr; gap:6px; padding:18px 0; border-bottom:1px solid var(--line); }
+.points .n{ font-family:var(--serif); font-size:1.15rem; color:var(--cocoa); font-variant-numeric:lining-nums; }
+.points b{ display:block; font-weight:700; }
+.points p:not([class]){ margin-top:4px; color:var(--soft); font-size:.95rem; text-wrap:balance; }
+
+/* 가격 */
+.price{ border-top:1px solid var(--brown); }
+.price .row{ display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:20px 0; border-bottom:1px solid var(--line); }
+.price dt{ font-weight:700; }
+.price dt small{ display:block; font-weight:400; font-size:.86rem; color:var(--soft); margin-top:2px; }
+.price dd{ margin:0; font-family:var(--serif); font-size:1.5rem; color:var(--brown); white-space:nowrap; font-variant-numeric:lining-nums tabular-nums; }
+.price dd small{ font-family:var(--sans); font-size:.82rem; margin-left:2px; color:var(--soft); }
+.pnote{ margin-top:16px; font-size:.9rem; color:var(--soft); }
+.menu-line{ margin-top:22px; display:flex; flex-wrap:wrap; gap:8px; }
+.menu-line span{ padding:5px 12px; border:1px solid var(--line); border-radius:var(--r); font-size:.88rem; background:var(--card); }
+
+/* 예약 */
+.book{ display:grid; gap:12px; }
+.book li{ list-style:none; background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:22px; }
+.book .n{ font-family:var(--serif); font-size:1.4rem; color:var(--cocoa); font-variant-numeric:lining-nums; }
+.book h3{ margin-top:10px; font-size:1.05rem; font-weight:700; }
+.book p:not([class]){ margin-top:6px; color:var(--soft); font-size:.95rem; text-wrap:balance; }
+.book-wrap{ margin:0; padding:0; }
+.booking .btns{ margin-top:28px; }
+
+/* 오시는 길 */
+.visit{ display:grid; gap:30px; }
+.info{ margin:0; border-top:1px solid var(--brown); }
+.info .row{ display:grid; grid-template-columns:80px 1fr; gap:12px; padding:15px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-family:var(--serif); color:var(--cocoa); }
+.info dd{ margin:0; text-wrap:balance; }
+.info dd small{ display:block; margin-top:2px; font-size:.88rem; color:var(--soft); }
+.visit .btns{ margin-top:24px; }
+.mapframe{ width:100%; aspect-ratio:4/3; border:0; display:block; background:var(--milk); border-radius:var(--r); }
+
+/* 푸터 */
+.foot{ margin-top:clamp(90px,12vw,140px); border-top:1px solid var(--line); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:14px; }
+.foot .logo{ color:var(--brown); }
+.foot p{ margin:0 0 6px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--brown); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; border-left:1px solid #6A5244; }
+.quick a:first-child{ border-left:0; background:#3B2B22; }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+
+@media (min-width:640px){
+  .rooms{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .book{ grid-template-columns:repeat(3,1fr); }
+}
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .grid{ grid-template-columns:1.2fr .8fr; gap:clamp(40px,6vw,88px); }
+  .care{ grid-template-columns:.8fr 1.2fr; gap:clamp(40px,6vw,88px); }
+  .visit{ grid-template-columns:1fr 1.1fr; gap:clamp(40px,6vw,88px); align-items:center; }
+  .foot{ padding-bottom:44px; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-kakao" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3C6.5 3 2 6.5 2 10.8c0 2.8 1.9 5.2 4.7 6.6l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.5 10-7.9S17.5 3 12 3z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="비비왁싱 처음으로">Vivi Waxing<small>비비왁싱</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#space">Space</a><a href="#care">Care</a><a href="#price">Price</a><a href="#booking">Booking</a><a href="#visit">Visit</a>
+      <a class="btn dark" href="https://pf.kakao.com/_xexakYxb" target="_blank" rel="noopener">카톡 예약</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#space">Space</a><a href="#care">Care</a><a href="#price">Price</a><a href="#booking">Booking</a><a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap grid">
+      <div class="reveal">
+        <p class="label">Bupyeong · 24H Reservation</p>
+        <h1 id="hero-h">Vivi<br />Waxing</h1>
+        <p class="lead">불편없는 포근한 공간이 <span class="nw">되어드릴께요</span></p>
+        <p class="lead2">부평역 1분거리 다이소건물 9층</p>
+        <div class="btns">
+          <a class="btn dark" href="https://pf.kakao.com/_xexakYxb" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 예약 · 상담</a>
+          <a class="btn line" href="tel:01056282981"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화</a>
+        </div>
+      </div>
+      <div class="now reveal">
+        <p class="k">NOW · 비비왁싱</p>
+        <p class="t" id="nowTime">24H</p>
+        <p class="m" id="nowMsg">연중무휴 24시 예약제 운영</p>
+        <p class="s" id="nowSub">심야시술 밤 10시 - 오전 9시까지</p>
+        <ul>
+          <li>심야예약은 당일 9시까지는 예약해주세요!</li>
+          <li>당일예약 · 사전예약 가능</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="space" aria-labelledby="space-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Space</p>
+        <h2 id="space-h">Your own room</h2>
+        <p>대기공간, 개인시술룸, 시술룸내 샤워실, 개인브로우바로 마련되어 있어요.</p>
+      </div>
+      <ul class="rooms">
+        <li class="reveal"><span class="en">Private room</span><b>개인 시술룸</b></li>
+        <li class="reveal"><span class="en">Shower</span><b>시술룸내 샤워실</b></li>
+        <li class="reveal"><span class="en">Brow bar</span><b>개인 브로우바</b></li>
+        <li class="reveal"><span class="en">Lounge</span><b>대기공간</b></li>
+      </ul>
+      <p class="quote reveal">민망함을 최소화 해드리기 위해 밝은 조명이 아닌 아늑한 조명으로 <span class="nw">준비되어 있어요.</span><small>비비왁싱 원장 보배</small></p>
+    </div>
+  </section>
+
+  <section class="sec band" id="care" aria-labelledby="care-h">
+    <div class="wrap care">
+      <figure class="reveal">
+        <img loading="lazy" src="vv-lycon.webp" alt="시술룸 선반 위 라이콘 왁스 워머와 케어 제품" width="800" height="1000" />
+        <figcaption>비비왁싱 시술룸</figcaption>
+      </figure>
+      <div>
+        <div class="head reveal">
+          <p class="label">Care</p>
+          <h2 id="care-h">Gentle, <span class="nw">one by one</span></h2>
+        </div>
+        <ol class="points">
+          <li class="reveal"><span class="n">01</span><div><b>라이콘 왁스</b><p>직접 제 몸에 닿아보고 느껴보고 선택한 브랜드에요.</p></div></li>
+          <li class="reveal"><span class="n">02</span><div><b>한분 한분 템포에 맞춰</b><p>통증에 많이 예민하신 분들도 한분 한분 템포에 맞춰 시술해드리고 있답니다.</p></div></li>
+          <li class="reveal"><span class="n">03</span><div><b>추가시술 권유 없이</b><p>고객님들이 계시는 동안 편안한 공간이 되어드리기 위해 추가시술 권유를 하지않고 있습니다.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="price" aria-labelledby="price-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Price</p>
+        <h2 id="price-h">Price</h2>
+      </div>
+      <dl class="price reveal">
+        <div class="row"><dt>여성 브라질리언<small>진정팩 + 앰플</small></dt><dd>60,000<small>원</small></dd></div>
+        <div class="row"><dt>남성 브라질리언<small>진정팩 + 앰플</small></dt><dd>85,000<small>원</small></dd></div>
+        <div class="row"><dt>심야시술<small>밤 10시 - 오전 9시까지</small></dt><dd>+10,000<small>원</small></dd></div>
+      </dl>
+      <p class="pnote reveal">페이스 · 바디 왁싱 가격은 카카오톡으로 <span class="nw">문의해 주세요.</span></p>
+      <div class="menu-line reveal" aria-label="시술 부위"><span>브라질리언왁싱</span><span>페이스왁싱</span><span>바디왁싱</span><span>눈썹왁싱</span><span>헤어라인왁싱</span></div>
+    </div>
+  </section>
+
+  <section class="sec band booking" id="booking" aria-labelledby="booking-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Booking</p>
+        <h2 id="booking-h">24H reservation</h2>
+        <p>연중무휴 24시 예약제로 운영해요.</p>
+      </div>
+      <ol class="book book-wrap">
+        <li class="reveal"><span class="n">01</span><h3>예약 · 상담</h3><p>카카오톡 채널이나 네이버 톡톡으로 편하게 물어보세요.</p></li>
+        <li class="reveal"><span class="n">02</span><h3>심야 예약</h3><p>심야예약은 당일 9시까지는 예약해주세요!</p></li>
+        <li class="reveal"><span class="n">03</span><h3>주말도 가능</h3><p>토요일 · 일요일 예약 가능해요.</p></li>
+      </ol>
+      <div class="btns">
+        <a class="btn dark" href="https://pf.kakao.com/_xexakYxb" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 예약 · 상담</a>
+        <a class="btn line" href="https://talk.naver.com/w4za8v" target="_blank" rel="noopener">네이버 톡톡</a>
+        <a class="btn line" href="tel:01056282981"><svg aria-hidden="true"><use href="#i-phone"/></svg>010-5628-2981</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Visit</p>
+        <h2 id="visit-h">Find us</h2>
+      </div>
+      <div class="visit">
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>Address</dt><dd>인천 부평구 경원대로 1404 그랑프리빌딩 <span class="nw">9층 907호</span><small>엘레베이터 9층으로 올라오신 후 베이지색 벽면을 찾아주세요.</small></dd></div>
+            <div class="row"><dt>Subway</dt><dd>인천 1호선 부평역 1-2분 거리<small>지하상가로 오시는경우 11번 출구 1분 앞으로 직진하시면 (다이소, 청아보석, 빌라드마리 웨딩홀) 건물입니다!</small></dd></div>
+            <div class="row"><dt>Parking</dt><dd>건물 뒷편 지하주차장<small>최대 2시간 무료입니다. ^^</small></dd></div>
+            <div class="row"><dt>Tip</dt><dd>엘레베이터는 총 4개 입니다<small>주말에는 안쪽 4호기를 타시는걸 추천드립니다.</small></dd></div>
+            <div class="row"><dt>Call</dt><dd><a href="tel:01056282981">010-5628-2981</a></dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn dark" href="https://map.naver.com/p/entry/place/1908440994" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn line" href="tel:01056282981"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화</a>
+          </div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=%EC%9D%B8%EC%B2%9C%20%EB%B6%80%ED%8F%89%EA%B5%AC%20%EA%B2%BD%EC%9B%90%EB%8C%80%EB%A1%9C%201404&amp;output=embed" title="비비왁싱 위치 지도 · 인천 부평구 경원대로 1404" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo">Vivi Waxing</p>
+    <p>비비왁싱 · 인천 부평구 경원대로 1404 그랑프리빌딩 9층 907호 · <a href="tel:01056282981">010-5628-2981</a></p>
+    <p><a href="https://pf.kakao.com/_xexakYxb" target="_blank" rel="noopener">카카오톡 채널</a> · <a href="https://talk.naver.com/w4za8v" target="_blank" rel="noopener">네이버 톡톡</a> · <a href="https://www.instagram.com/viviwaxing/" target="_blank" rel="noopener">@viviwaxing</a> · <a href="https://blog.naver.com/kbb0190" target="_blank" rel="noopener">블로그</a></p>
+    <p>© Vivi Waxing</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="https://pf.kakao.com/_xexakYxb" target="_blank" rel="noopener">카톡 예약</a>
+  <a href="https://talk.naver.com/w4za8v" target="_blank" rel="noopener">톡톡</a>
+  <a href="tel:01056282981">전화</a>
+</nav>
+
+<script>
+(function(){
+  /* 리빌 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){ items.forEach(show); }, 2400);
+
+  /* 지금 시각(한국 시간) · 심야시술 시간대 안내 */
+  var tEl=document.getElementById('nowTime'), mEl=document.getElementById('nowMsg'), sEl=document.getElementById('nowSub');
+  function tick(){
+    var hh, mm;
+    try{
+      var parts=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+      parts.forEach(function(p){ if(p.type==='hour') hh=+p.value; if(p.type==='minute') mm=p.value; });
+    }catch(e){ return; }
+    if(hh===undefined) return;
+    tEl.textContent=(hh<10?'0':'')+hh+':'+mm;
+    if(hh>=22 || hh<9){ mEl.textContent='지금은 심야시술 시간이에요'; sEl.textContent='심야시술은 1만원 추가 적용됩니다.'; }
+    else { mEl.textContent='지금 예약 · 상담 가능해요'; sEl.textContent='심야시술 밤 10시 - 오전 9시까지'; }
+  }
+  tick(); setInterval(tick, 30000);
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
